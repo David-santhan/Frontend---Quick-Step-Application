@@ -1,0 +1,15 @@
+@media print {
+    body {
+        -webkit-print-color-adjust: exact; /* Ensures the background colors are printed in Chrome */
+        print-color-adjust: exact; /* Ensures compatibility with other browsers */
+      }
+      
+  
+    .form-container { /* Target the specific container */
+      background-image: url('./Images/bg.png'); /* Ensure this path is correct */
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+    }
+  }
+  
